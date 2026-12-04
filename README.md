@@ -1,15 +1,18 @@
+
 # Prompt Quizzer – A Quiz Game
 
 ## Introduction
-Prompt Quizzer is a simple quiz game made using HTML, CSS and JavaScript. It allows users to answer multiple-choice questions and check their scores.
+Prompt Quizzer is a simple quiz project made using HTML, CSS, and JavaScript. It allows users to answer questions and check their knowledge.
+
+This project includes an interactive quiz and a console-based quiz.
 
 ## Features
 - Contains 5 quiz questions.
-- Provides 4 options for each question.
-- Shows correct and wrong answer feedback.
-- Keeps track of the score.
-- Displays the final result.
-- Includes a restart option.
+- Multiple-choice questions in the interactive version.
+- Shows correct and incorrect answers.
+- Displays the final score.
+- Allows users to restart the quiz.
+- Console version uses prompt() and alert().
 
 ## Technologies Used
 - HTML
@@ -17,15 +20,36 @@ Prompt Quizzer is a simple quiz game made using HTML, CSS and JavaScript. It all
 - JavaScript
 
 ## Project Files
-- `index.html` – Contains the structure and design of the quiz.
-- `quiz.js` – Contains the quiz questions and JavaScript logic.
+- `index.html` – Structure of the interactive quiz.
+- `quiz.js` – JavaScript logic for the interactive quiz.
+- `quiz-console.js` – Console-based quiz using prompt() and alert().
+- `README.md` – Project documentation.
 
-## How to Run
+## How to Run the Interactive Quiz
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Open `index.html` in a browser.
+4. Select an answer and click the Next button.
+5. View your final score.
+
+## How to Run the Console Quiz
 1. Open the project folder in VS Code.
-2. Open the `index.html` file using Live Server or a browser.
-3. Select an answer from the given options.
-4. Click the Next button to continue.
-5. Check your final score after completing the quiz.
+2. Open the terminal.
+3. Run the following command:
+
+   `node quiz-console.js`
+
+4. Answer the questions in the prompts.
+5. Your final score will be displayed in an alert.
+
+## Learning Outcomes
+Through this project, I learned:
+- JavaScript variables and arrays.
+- Functions and loops.
+- If-else conditions.
+- User input handling.
+- Answer comparison and score calculation.
+- Basic HTML and CSS.
 
 ## Conclusion
-This project helped me understand JavaScript basics, functions, arrays, loops, conditions and user interaction.
+This project helped me understand the basics of JavaScript and how to create a simple quiz application using different approaches.
